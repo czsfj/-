@@ -1,0 +1,24 @@
+# Burp 第一天
+
+## 今天学习内容
+- 安装 Burp Suite
+- 配置代理
+- 安装 CA 证书
+- 抓到百度请求
+- 学会使用 HTTP History
+- 学会使用 Repeater
+- 修改参数并观察 Response
+
+## 今天学会了
+Request：浏览器发送给服务器的数据
+
+Response：服务器返回给浏览器的数据
+
+HTTP 200：请求成功
+
+HTTP 400 Bad Request：请求格式不符合服务器要求
+
+## 遇到的问题
+- 浏览器一开始打不开
+- 后来发现 Burp 配置正常
+- 修改百度请求后返回 Bad Request（属于正常现象）
