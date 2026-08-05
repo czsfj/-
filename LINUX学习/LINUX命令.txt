@@ -216,3 +216,132 @@ nano
 
 理解 Linux 文件系统基本操作，
 能够创建、查看、编辑和管理文件。
+# 2026-08-04 Git + GitHub + VS Code 学习记录
+
+## 一、Git 基础配置
+
+### 查看 Git 版本
+
+```bash
+git --version
+查看配置
+user.name=cl62157267
+user.email=86923233+cl62157267@users.noreply.github.com
+生成 SSH 公钥
+ssh-keygen -t ed25519 -C "你的GitHub邮箱"
+查看 SSH 文件
+ls ~/.ssh
+查看公钥内容
+cat ~/.ssh/id_ed25519.pub
+复制输出内容到：
+
+GitHub
+→ Settings
+→ SSH and GPG keys
+→ New SSH key
+测试 GitHub SSH 连接
+ssh -T git@github.com
+
+成功显示：
+
+Hi cl62157267! You've successfully authenticated, but GitHub does not provide shell access.
+克隆仓库
+git clone 仓库SSH地址
+
+例如：
+
+git clone git@github.com:cl62157267/-.git
+
+作用：
+
+把 GitHub 仓库下载到本地。
+
+查看当前目录
+ls
+
+查看文件和文件夹。
+
+进入目录
+
+普通目录：
+
+cd 文件夹名
+
+特殊名字：
+
+cd ./-
+
+原因：
+
+- 在 Linux 中有特殊含义。
+
+查看当前 Git 状态
+git status
+
+查看：
+
+当前分支
+是否修改文件
+是否需要提交
+
+成功状态：
+
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+四、Git 日常提交流程
+查看修改
+git status
+添加文件
+git add .
+
+作用：
+
+把所有修改加入提交准备区。
+
+创建提交记录
+git commit -m "说明文字"
+
+例如：
+
+git commit -m "更新Burp学习笔记"
+上传 GitHub
+git push
+
+本地：
+
+Ubuntu
+
+上传：
+
+GitHub
+下载 GitHub 最新内容
+git pull
+
+GitHub：
+
+↓
+
+本地电脑
+查看文件权限
+ls -l
+
+例如：
+
+-rw-r--r--
+
+权限：
+
+r = read    读取
+w = write   修改
+x = execute 执行
+修改文件权限
+
+所有人只能读取：
+
+chmod 444 文件名
+
+自己可以修改，别人只能看：
+
+chmod 644 文件名
